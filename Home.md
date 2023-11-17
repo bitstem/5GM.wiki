@@ -4,4 +4,4 @@
 
 - [Installation instructions](wiki/installation)
 - The configuration file
-- [Streaming RTP in static configuration mode](wiki/rtpstream)
+- [Streaming RTP in static configuration mode](wiki/Testing-a-Multicast-Stream)

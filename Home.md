@@ -3,5 +3,5 @@
 ## Documentation
 
 - [Installation instructions](wiki/Installation-Instructions)
-- The configuration file
 - [Streaming RTP in static configuration mode](wiki/Testing-a-Multicast-Stream)
+- [UDP packet format](wiki/Udp-Packet-Format)

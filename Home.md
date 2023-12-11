@@ -4,4 +4,4 @@
 
 - [Installation instructions](wiki/Installation-Instructions)
 - [Streaming RTP in static configuration mode](wiki/Testing-a-Multicast-Stream)
-- [UDP packet format](wiki/Udp-Packet-Format)
+- [UDP packet format](wiki/UDP-I-Q-Packet-Format)

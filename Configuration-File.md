@@ -39,6 +39,61 @@ cell: {
 | ` semi_static_cfi_r16: false; ` | 3GPP Rel-16 extension: Set semi-static CFI in MIB. |
 | ` pbch_repetition_r16: false; ` | 3GPP Rel-16 extension: Enable PBCH repetition. |
 
+# Data Input Parameters
+```
+input: {
+  mode: "static";
+  static: {
+    mbsfn_area: 0;
+    sais: (0);
+    signalling_mcs: 2;
+    pmchs: (
+      {
+        last_subframe: 767;
+        data_mcs: 9;
+        service_id: 0x000010;
+        ingress: {
+          tun_interface_name: "5gm_pmch_1";
+        };
+      }
+    );
+  };
+};
+```
+
+# Data Output Parameters
+```
+output: {
+  iq :
+  {
+    send_to: "bladerf";
+    bladerf:
+    {
+      gain: 66;
+      fixed_tx_ts_offset = 30;
+      device_string = "";
+    };
+    udp :
+    {
+      holdoff_time_when_unreachable = 2;
+      target :
+      {
+        ip = "239.1.1.22";
+        port = "31200";
+      };
+      leap_seconds = 18;
+      fixed_tx_ts_offset = 200;
+    };
+    file :
+    {
+      enabled = false;
+      format = "CF32";
+      file_name = "iq_samples.dat";
+      stop_after = 10240;
+    };
+  };
+};
+```
 
 # Complete example file
 ```

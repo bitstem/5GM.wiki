@@ -107,6 +107,23 @@ output: {
 };
 ```
 
+|  | |
+| --- | --- |
+| ` iq > send_to: "bladerf"; ` | Target for generated I/Q data. "bladerf" to output to a Nuand BladeRF SDR, "udp" to send as UDP packets |
+| ` bladerf: ` | Configuration parameters for BladeRF output |
+| ` gain: 66; ` | System gain (in dB) | 
+| ` fixed_tx_ts_offset = 30; ` | Fixed offset in ms added to the packet timestamp |
+| ` device_string = ""; ` | Additional configuration passed to the BladeRF library when initialising the device |
+| ` udp : ` | Configuration parameters for UDP output |
+| ` target : ` | IP address and port to send packets to. Can be unicast or multicast | 
+| ` leap_seconds = 18; ` | Leap seconds added to UTC time to get GPS time |
+| ` fixed_tx_ts_offset = 200; ` | Fixed offset in ms added to the packet timestamp |
+| ` file : ` | Configuration parameters for file output |
+| ` enabled = false; ` | true: create a file containg I/Q data, false: disabled | 
+| ` format = "CF32"; ` | Format of the samples in the created file. Supported values: "CF32" - 32bit complex floats, use for input to rt-mbms-modem / "SC16Q11" - 16 bit signed complex Q11 fixed point |
+| ` file_name = "iq_samples.dat"; ` | Name of created file | 
+| ` stop_after = 10240; ` | Stop writing to the file after this many subframes. 10240 = one complete cycle of the radio frame number. |
+
 # Complete example file
 ```
 cell: {

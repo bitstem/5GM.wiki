@@ -124,6 +124,42 @@ output: {
 | ` file_name = "iq_samples.dat"; ` | Name of created file | 
 | ` stop_after = 10240; ` | Stop writing to the file after this many subframes. 10240 = one complete cycle of the radio frame number. |
 
+# RESTful API Parameters
+```
+api :
+{
+  enabled = true;
+  listen_address = "0.0.0.0";
+  listen_port = 4000;
+};
+```
+
+|  | |
+| --- | --- |
+| `enabled = true;` | Enable the built-in API | 
+| `listen_address = "0.0.0.0";` | Address of the interface to bind to. 0.0.0.0 for all interfaces. | 
+| `listen_port = 4000;` | Port to listen for connections on |
+
+# Test Mode Parameters
+```
+test_modes :
+{
+  zero_frames :
+  {
+    enabled = false;
+    interval = 1;
+  };
+};
+```
+|  | |
+| --- | --- |
+| ` zero_frames ` | Params for testing zero'd subframes (N flag set, no data) | 
+| ` interval = 1; ` | Zero every N subframes |
+
+# Log Levels
+
+All appliation modules can be configured with log levels "trace", "debug", "info", "warn", "err", "critical", "off".
+
 # Complete example file
 ```
 cell: {

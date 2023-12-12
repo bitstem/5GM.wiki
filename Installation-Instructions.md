@@ -8,7 +8,7 @@ sudo apt-get update
 sudo apt-get install bladerf bladerf-fpga-hostedxa4 smcroute
 ````
 
-3. Plug your BladeRF into a USB3 port (the blue ones, USB2 will not work) and verify that it's reachable:
+3. [Only if using "bladerf" output mode] - Plug your BladeRF into a USB3 port (the blue ones, USB2 will not work) and verify that it's reachable:
 ````
 bladeRF-cli -p
 You should get something like this:

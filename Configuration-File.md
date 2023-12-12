@@ -109,7 +109,7 @@ output: {
 
 |  | |
 | --- | --- |
-| ` iq > send_to: "bladerf"; ` | Target for generated I/Q data. "bladerf" to output to a Nuand BladeRF SDR, "udp" to send as UDP packets |
+| ` iq > send_to: "bladerf"; ` | Target for generated I/Q data. "bladerf" to output to a Nuand BladeRF SDR, "udp" to send as UDP packets, also see [UDP packet header format description](wiki/UDP-I-Q-Packet-Format) |
 | ` bladerf: ` | Configuration parameters for BladeRF output |
 | ` gain: 66; ` | System gain (in dB) | 
 | ` fixed_tx_ts_offset = 30; ` | Fixed offset in ms added to the packet timestamp |

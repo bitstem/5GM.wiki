@@ -60,6 +60,18 @@ input: {
   };
 };
 ```
+|  | |
+| --- | --- |
+| ` mode: "static"; ` | Input mode: "static" for stand-alone operation, "m2" for configuration through broadcast core |
+| ` static: { ` | Parameters for static/stand-alone operation |
+| ` mbsfn_area: 0; ` | MBSFN area ID | 
+| ` sais: (0); ` | List of MBMS service area IDs |
+| ` signalling_mcs: 2; ` | MCS for MCCH and first MCH subframes |
+| ` pmchs: ( ` | List of PMCHs to configure |
+| ` last_subframe: 767; ` | Number of MBSFN subframe assigned to this PMCH |
+| ` data_mcs: 9; ` | MCS for MCH subframes |
+| ` service_id: 0x000010; ` | Service ID, together with MNC and MCC this gives the TMGI | 
+| ` tun_interface_name: "5gm_pmch_1"; ` | Name of the tunnel network interface created |
 
 # Data Output Parameters
 ```

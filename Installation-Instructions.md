@@ -6,7 +6,7 @@ CPU: Intel i5 or i7
 
 ***
 
-### 1. Install PPAs and dependencies:
+### 1. Install PPAs of dependencies:
 ````
 sudo add-apt-repository ppa:pistache+team/unstable
 sudo add-apt-repository ppa:nuandllc/bladerf

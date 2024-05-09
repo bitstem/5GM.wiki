@@ -1,6 +1,6 @@
-1. Install Ubuntu 24.04 LTS or 22.04 LTS on an Intel i5 or i7 NUC (or comparable)
+### 1. Install Ubuntu 24.04 LTS or 22.04 LTS on an Intel i5 or i7 NUC (or comparable)
 
-2. Install PPAs and dependencies:
+### 2. Install PPAs and dependencies:
 ````
 sudo add-apt-repository ppa:pistache+team/unstable
 sudo add-apt-repository ppa:nuandllc/bladerf
@@ -8,7 +8,7 @@ sudo apt-get update
 sudo apt-get install bladerf bladerf-fpga-hostedxa4 smcroute ca-certificates curl
 ````
 
-3. Add the Bitstem package repository
+### 3. Add the Bitstem package repository
 
 Download the signing key:
 ```
@@ -25,25 +25,25 @@ echo \
   sudo tee /etc/apt/sources.list.d/bitstem.list > /dev/null
 ```
 
-4. Install 5GM
+### 4. Install 5GM
 ````
 sudo apt update
 sudo install 5gm
 ````
 
-5. This version installs a systemd unit for 5GM. You can control the service through
+This version installs a systemd unit for 5GM. You can control the service through
 ````
-systemctl start/stop/restart/... 5gm
+sudo systemctl start/stop/restart/... 5gm
 ````
 
 If you want to run the process manually, stop the service first:
 
 ````
 systemctl stop 5gm
-/usr/bin/5gm
+/opt/5gm/bin/5gm
 ````
 
-6. Updating 5GM
+### 6. Updating 5GM
 
 Future updates can be installed by running:
 ````

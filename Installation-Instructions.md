@@ -34,7 +34,7 @@ echo \
 ### 3. Install 5GM
 ````
 sudo apt update
-sudo install 5gm
+sudo apt install 5gm
 ````
 
 This version installs a systemd unit for 5GM. You can control the service through

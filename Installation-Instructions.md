@@ -54,5 +54,5 @@ systemctl stop 5gm
 Future updates can be installed by running:
 ````
 sudo apt update
-sudo install 5gm
+sudo apt install 5gm
 ````

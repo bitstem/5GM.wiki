@@ -84,14 +84,7 @@ Each packet carries a fixed number of 320 samples.
 | **V** | Version = 00 |
 | **N** |  set on frames the modulator did not receive incoming data packets for, and for which 3GPP specs ask that the transmitter be muted |
 
-The timing information for transmission of the first sample in the packet is provided as *seconds since GPS epoch* + *milliseconds within that second* + offset within that millisecond.
-
-The offset value is calculated as follows:
-| Sample Rate | Offset Value | Values |
-| ----------- | ------------ | ----------- |
-| 3.84 (15 PRBs) | Index of first sample in packet * 4 | 0, 1280, 2560, ..., 15360 |
-| 7.68 (25 PRBs) | Index of first sample in packet * 2 | 0, 640, 1280, ..., 15360 |
-| all others | Index of first sample in packet | 0, 320, 640, ..., (packets/ms * 320) |
+The timing information for transmission of the first sample in the packet is provided as *seconds since GPS epoch* + *milliseconds within that second* +  *offset of the first sample in the packet within that millisecond*.
 
 # Packet Sizes and Data Rates
 

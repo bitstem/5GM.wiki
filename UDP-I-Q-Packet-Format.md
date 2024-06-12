@@ -61,10 +61,10 @@ Each packet carries a fixed number of 320 samples.
 </tr>
   <tr>
 <td/>
-<td colspan="8" style="text-align:center;">Sample 0 Q MSB</td>
-<td colspan="8" >Sample 0 Q LSB</td>
-<td colspan="8" >Sample 0 I MSB</td>
+<td colspan="8" style="text-align:center;">Sample 0 I MSB</td>
 <td colspan="8" >Sample 0 I LSB</td>
+<td colspan="8" >Sample 0 Q MSB</td>
+<td colspan="8" >Sample 0 Q LSB</td>
 </tr>
 <tr>
 <td/>
@@ -72,10 +72,10 @@ Each packet carries a fixed number of 320 samples.
 </tr>
   <tr>
 <td/>
-<td colspan="8" >Sample 319 Q MSB</td>
-<td colspan="8" >Sample 319 Q LSB</td>
 <td colspan="8" >Sample 319 I MSB</td>
 <td colspan="8" >Sample 319 I LSB</td>
+<td colspan="8" >Sample 319 Q MSB</td>
+<td colspan="8" >Sample 319 Q LSB</td>
 </tr>
 </table>
 

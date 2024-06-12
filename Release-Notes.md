@@ -1,3 +1,7 @@
+## v0.9.5
+* Re-enabled I/Q file writer for formats SC16Q11, CF32, INT16_BE, JSON
+* Fixed a regression in 0.9.4 that caused a crash in dedicated mode startup
+
 ## v0.9.4
 * MCH: multiplex MCCH and MTCH in MCCH subframes
 * Check for config file write permission at application start

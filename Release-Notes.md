@@ -8,7 +8,7 @@
 * Improved error message for missing log_level config settings
 * Moved logging for PCH and PCCH into separate modules
 * SIB1/SIB1-MBMS: correctly set trackingAreaCode and cellIdentity
-* Mixed/QRD mode: send paging messages in all PFs/POs to alert all pottential UEs to new CMAS messages
+* Mixed/QRD mode: send paging messages in all PFs/POs to alert all potential UEs to new CMAS messages
 * Optimisation: improved performance and parallelisation in MAC and PHY processing
 
 ## v0.9.3

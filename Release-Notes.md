@@ -1,3 +1,6 @@
+## v0.9.7
+* Reverted parallel processing regions to use TBB instead of OpenMP like in version < 0.9.4. OpenMP was causing high CPU load and threading overhead on some Ubuntu 22.04 installations.
+
 ## v0.9.6
 * MCH: fill padding with random data to mitigate high PAPR that resulted from zero padding in 15kHz MBSFN subframe 0.
 * M1/M2: new config option input.m2.verify_sync_counts_crc to disable CRC checks of SYNC count packet headers

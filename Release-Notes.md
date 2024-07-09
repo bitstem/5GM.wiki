@@ -1,3 +1,8 @@
+## v0.9.8
+* PMCH repetition: corrected multiplication of repeated symbols
+* Output: added new 'null' output (just discards created samples and does no PHY and MAC layer processing)
+* MSI: corrected setting of subframe index for sessions other than the first one in an MCH
+
 ## v0.9.7
 * Reverted parallel processing regions to use TBB instead of OpenMP like in version < 0.9.4. OpenMP was causing high CPU load and threading overhead on some Ubuntu 22.04 installations.
 

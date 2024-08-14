@@ -10,4 +10,4 @@ Set up routing for a multicast subnet to 5gm_pmch_1:
 
 Use ffmpeg to output an MPEG_TS stream wrapped in RTP to an address in this subnet:
 
-`ffmpeg -stream_loop -1 -re -i <Input-file> -vcodec copy -an -f rtp_mpegts udp://239.11.4.50:9988`
+`ffmpeg -stream_loop -1 -re -i <Input-file> -vcodec copy -an -f rtp_mpegts -rtsp_flags skip_rtcp=true udp://239.11.4.50:9988`

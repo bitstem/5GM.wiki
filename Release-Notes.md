@@ -1,3 +1,14 @@
+## v0.9.11
+* **FIX:** corrected bit shift of header CRC value in GTP-U SYNC counts packets
+* Now handles MCEConfigurationUpdate on M2
+* Linked against latest version of Pistache
+
+## v0.9.10
+(internal build, not distributed)
+
+## v0.9.9
+* Functionally unchanged rebuild to link against latest version of Pistache
+
 ## v0.9.8
 * PMCH repetition: corrected multiplication of repeated symbols
 * Output: added new 'null' output (just discards created samples and does no PHY and MAC layer processing)

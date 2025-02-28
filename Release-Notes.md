@@ -1,3 +1,12 @@
+## v0.9.12
+* Honors S1 WriteReplaceWarning repetition period
+* Fixes an issue where receiving a Kill request over S1 would prevent reception of further S1 PDUs
+* Quicker UE CMAS reception for long CMAS repetition periods, modulator now waits for a full paging cycle to complete before the first repetition of associated SIB12s, to make sure all UEs have had a chance to get the PCCH notification
+* Corrects an issue where REG assignment was incorrect for some PCIs, which could cause a segfault in PCFICH creation
+* Detects jumps in system wall clock time and re-establishes the TTI and UDP time bases, e.g. in situations where an NTP client syncs the system time after 5GM has already started
+* Restores zero frame test mode for BladeRF output mode
+* Template config file: S1 is now disabled by default, it does not make much sense in combination with the default static mode
+
 ## v0.9.11
 * **FIX:** corrected bit shift of header CRC value in GTP-U SYNC counts packets
 * Now handles MCEConfigurationUpdate on M2

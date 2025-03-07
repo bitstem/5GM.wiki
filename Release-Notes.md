@@ -1,3 +1,6 @@
+## v0.9.13
+* Fixed a regression introduced by the REG assignment changes from 0.9.12: corrected assignment for all possible reference signal shift values.
+
 ## v0.9.12
 * Honors S1 WriteReplaceWarning repetition period
 * Fixes an issue where receiving a Kill request over S1 would prevent reception of further S1 PDUs

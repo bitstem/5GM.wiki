@@ -56,9 +56,9 @@ Depending on encoding:
 | Encoding | Language Indicator | Characters per Segment | Max Characters |
 |----------|---------------------|--------------------------|----------------|
 | GSM-7    | No                  | 93                       | 1395           |
-| GSM-7    | Yes (2-char prefix) | 90                       | 1350           |
+| GSM-7    | Yes (2-char prefix + CR) | 90                       | 1350           |
 | UCS2     | No                  | 41                       | 615            |
-| UCS2     | Yes (2-char prefix) | 40                       | 600            |
+| UCS2     | Yes (2-char GSM-7 prefix + padding) | 40                       | 600            |
 
 All variants sharing the same Serial Number are segmented separately but must fit within this limit.
 
